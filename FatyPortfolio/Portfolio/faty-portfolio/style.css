@@ -1,0 +1,47 @@
+/* Minimal custom styles, tailwind handles most */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #0F0715; 
+}
+::-webkit-scrollbar-thumb {
+    background: #2a1b38; 
+    border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #8B5CF6; 
+}
+
+/* Gradient text utility */
+.text-gradient {
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(to right, #8B5CF6, #D8B4FE);
+}
+
+/* Animations */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-up {
+    animation: fadeUp 0.8s ease-out forwards;
+}
+
+.opacity-0-init {
+    opacity: 0;
+}

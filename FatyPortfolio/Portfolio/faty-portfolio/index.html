@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sokhna Mame Faty Seck - Portfolio</title>
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gerold: {
+                            bg: '#0F0715',
+                            card: '#140C1C',
+                            primary: '#8B5CF6',
+                            textPrimary: '#F3F4F6',
+                            textSecondary: '#9CA3AF',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body
+    class="bg-gerold-bg text-gerold-textPrimary font-sans antialiased overflow-x-hidden selection:bg-gerold-primary selection:text-white">
+
+    <!-- Header / Navigation -->
+    <header
+        class="fixed w-full top-0 z-50 bg-gerold-bg/80 backdrop-blur-md border-b border-white/5 transition-all duration-300"
+        id="header">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-tighter">
+                Faty<span class="text-gerold-primary">.</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#about" class="text-gerold-textPrimary hover:text-gerold-primary transition-colors">À
+                    propos</a>
+                <a href="#resume"
+                    class="text-gerold-textPrimary hover:text-gerold-primary transition-colors">Parcours</a>
+                <a href="#skills"
+                    class="text-gerold-textPrimary hover:text-gerold-primary transition-colors">Compétences</a>
+                <a href="#projects"
+                    class="text-gerold-textPrimary hover:text-gerold-primary transition-colors">Projets</a>
+            </nav>
+
+            <a href="#contact"
+                class="hidden md:inline-block px-6 py-2.5 rounded-full bg-gerold-primary/10 text-gerold-primary font-medium border border-gerold-primary/20 hover:bg-gerold-primary hover:text-white transition-all duration-300">
+                Me Contacter
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-2xl focus:outline-none">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Dropdown -->
+        <div id="mobile-menu"
+            class="hidden absolute top-full left-0 w-full bg-gerold-card border-b border-white/5 shadow-2dl">
+            <nav class="flex flex-col space-y-4 p-6 font-medium">
+                <a href="#about"
+                    class="mobile-link text-gerold-textPrimary hover:text-gerold-primary transition-colors">À propos</a>
+                <a href="#resume"
+                    class="mobile-link text-gerold-textPrimary hover:text-gerold-primary transition-colors">Parcours</a>
+                <a href="#skills"
+                    class="mobile-link text-gerold-textPrimary hover:text-gerold-primary transition-colors">Compétences</a>
+                <a href="#projects"
+                    class="mobile-link text-gerold-textPrimary hover:text-gerold-primary transition-colors">Projets</a>
+                <a href="#contact" class="mobile-link text-gerold-primary transition-colors">Me Contacter</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-24 md:pt-32">
+        <!-- Section 2: Hero -->
+        <section id="hero"
+            class="container mx-auto px-6 py-20 min-h-[80vh] flex flex-col md:flex-row items-center justify-between">
+            <div class="md:w-1/2 space-y-6 scroll-reveal">
+                <p class="text-xl md:text-2xl font-medium text-gerold-textSecondary">Bonjour,</p>
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight">
+                    Je suis <br>
+                    <span class="text-gradient">Sokhna Mame Faty Seck</span>
+                </h1>
+                <h2 class="text-2xl md:text-4xl font-semibold text-gerold-primary">Développeuse Web Front</h2>
+                <p class="text-lg text-gerold-textSecondary md:pr-12 leading-relaxed">
+                    Je suis passionnée par la création d'interfaces web performantes avec Tailwind CSS et JavaScript.
+                </p>
+                <div class="pt-6 flex flex-wrap gap-4">
+                    <a href="#contact"
+                        class="px-8 py-4 rounded-full bg-gerold-primary text-white font-semibold hover:bg-opacity-90 transition-all duration-300 shadow-[0_0_20px_rgba(139,92,246,0.3)] hover:shadow-[0_0_30px_rgba(139,92,246,0.6)]">
+                        Collaborons ensemble <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-5/12 mt-16 md:mt-0 relative scroll-reveal delay-200">
+                <!-- Circular Placeholder for Photo -->
+                <div class="relative w-72 h-72 md:w-96 md:h-96 mx-auto">
+                    <!-- Outer rotating ring effect -->
+                    <div
+                        class="absolute inset-0 rounded-full border border-gerold-primary/30 border-dashed animate-[spin_10s_linear_infinite]">
+                    </div>
+                    <!-- Inner glow -->
+                    <div class="absolute inset-4 rounded-full bg-gerold-primary/10 blur-xl"></div>
+                    <!-- Image container -->
+                    <div
+                        class="absolute inset-4 rounded-full overflow-hidden border-4 border-gerold-card bg-[#1A1325] flex items-center justify-center">
+                        <img src="./image1.jpeg" alt="Sokhna Mame Faty Seck" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+                <!-- Floating badge -->
+                <div class="absolute top-10 -left-6 md:-left-12 bg-gerold-card px-6 py-3 rounded-2xl border border-white/5 shadow-xl animate-bounce"
+                    style="animation-duration: 3s;">
+                    <div class="flex items-center gap-3">
+                        <span class="text-gerold-primary text-2xl"><i class="fa-solid fa-code"></i></span>
+                        <div>
+                            <p class="text-sm text-gerold-textSecondary">Spécialité</p>
+                            <p class="font-bold">Frontend</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: À propos -->
+        <section id="about" class="bg-[#140C1C] py-24 border-y border-white/5">
+            <div class="container mx-auto px-6">
+                <div class="max-w-3xl mx-auto text-center scroll-reveal">
+                    <span
+                        class="text-gerold-primary font-semibold tracking-wider uppercase text-sm mb-4 block">Découvrir</span>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-8">À propos de moi</h2>
+                    <p class="text-xl text-gerold-textSecondary leading-relaxed">
+                        Je suis une développeuse web passionnée par le développement web. J'aime créer des expériences
+                        utilisateurs
+                        professionnelles, esthétiques et intuitives. Mon objectif est de transformer des idées complexes
+                        en interfaces simples et élégantes.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4 & 5: Formation et Expériences -->
+        <section id="resume" class="py-24 container mx-auto px-6">
+            <div class="text-center mb-16 scroll-reveal">
+                <span
+                    class="text-gerold-primary font-semibold tracking-wider uppercase text-sm mb-4 block">Parcours</span>
+                <h2 class="text-4xl md:text-5xl font-bold">Formations & Expériences</h2>
+            </div>
+
+            <div
+                class="max-w-4xl mx-auto relative before:absolute before:inset-0 before:ml-5 md:before:ml-[50%] before:-translate-x-px md:before:translate-x-0 before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-gerold-primary/50 before:to-transparent">
+
+                <!-- Timeline Item 1: L2 -->
+                <div
+                    class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group mb-12 scroll-reveal">
+                    <div
+                        class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-gerold-bg bg-gerold-primary text-white shadow shadow-gerold-primary/50 absolute left-0 md:left-1/2 -translate-x-1/2 z-10 transition-transform duration-300 group-hover:scale-125">
+                        <i class="fa-solid fa-graduation-cap text-sm"></i>
+                    </div>
+                    <div
+                        class="w-[calc(100%-4rem)] md:w-[calc(50%-3rem)] ml-auto md:ml-0 bg-[#1A1325] p-6 rounded-2xl border border-white/5 hover:border-gerold-primary/50 transition-colors duration-300 relative">
+                        <div
+                            class="absolute top-6 -left-3 md:group-odd:left-auto md:group-odd:-right-3 md:group-even:-left-3 w-3 h-3 bg-[#1A1325] rotate-45 border-b border-l md:group-odd:border-r md:group-odd:border-t md:group-odd:border-b-0 md:group-odd:border-l-0 border-white/5 group-hover:border-gerold-primary/50 z-0">
+                        </div>
+                        <span class="text-gerold-primary font-semibold text-sm mb-2 block">2025 - 2026</span>
+                        <h3 class="text-xl font-bold text-gerold-textPrimary mb-1">Licence 2 en Génie Informatique</h3>
+                        <p class="text-gerold-textSecondary text-sm">Approfondissement des concepts de développement et
+                            génie logiciel.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2: L1 -->
+                <div
+                    class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group mb-12 scroll-reveal delay-100">
+                    <div
+                        class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-gerold-bg bg-gerold-primary text-white shadow shadow-gerold-primary/50 absolute left-0 md:left-1/2 -translate-x-1/2 z-10 transition-transform duration-300 group-hover:scale-125">
+                        <i class="fa-solid fa-graduation-cap text-sm"></i>
+                    </div>
+                    <div
+                        class="w-[calc(100%-4rem)] md:w-[calc(50%-3rem)] ml-auto md:ml-0 bg-[#1A1325] p-6 rounded-2xl border border-white/5 hover:border-gerold-primary/50 transition-colors duration-300 relative">
+                        <div
+                            class="absolute top-6 -left-3 md:group-odd:left-auto md:group-odd:-right-3 md:group-even:-left-3 w-3 h-3 bg-[#1A1325] rotate-45 border-b border-l md:group-odd:border-r md:group-odd:border-t md:group-odd:border-b-0 md:group-odd:border-l-0 border-white/5 group-hover:border-gerold-primary/50 z-0">
+                        </div>
+                        <span class="text-gerold-primary font-semibold text-sm mb-2 block">2024 - 2025</span>
+                        <h3 class="text-xl font-bold text-gerold-textPrimary mb-1">Licence 1 en Génie Informatique</h3>
+                        <p class="text-gerold-textSecondary text-sm">Fondamentaux de l'informatique et de la
+                            programmation.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3: Stage -->
+                <div
+                    class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group scroll-reveal delay-200">
+                    <div
+                        class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-gerold-bg bg-gerold-primary text-white shadow shadow-gerold-primary/50 absolute left-0 md:left-1/2 -translate-x-1/2 z-10 transition-transform duration-300 group-hover:scale-125">
+                        <i class="fa-solid fa-briefcase text-sm"></i>
+                    </div>
+                    <div
+                        class="w-[calc(100%-4rem)] md:w-[calc(50%-3rem)] ml-auto md:ml-0 bg-[#1A1325] p-6 rounded-2xl border border-white/5 hover:border-gerold-primary/50 transition-colors duration-300 relative">
+                        <div
+                            class="absolute top-6 -left-3 md:group-odd:left-auto md:group-odd:-right-3 md:group-even:-left-3 w-3 h-3 bg-[#1A1325] rotate-45 border-b border-l md:group-odd:border-r md:group-odd:border-t md:group-odd:border-b-0 md:group-odd:border-l-0 border-white/5 group-hover:border-gerold-primary/50 z-0">
+                        </div>
+                        <span class="text-gerold-primary font-semibold text-sm mb-2 block">Stage L1</span>
+                        <h3 class="text-xl font-bold text-gerold-textPrimary mb-1">Stage à TGI</h3>
+                        <p class="text-gerold-textSecondary text-sm">Photoshop, WordPress et création de sites web.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section 6: Compétences -->
+        <section id="skills" class="bg-[#140C1C] py-24 border-y border-white/5">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 scroll-reveal">
+                    <span
+                        class="text-gerold-primary font-semibold tracking-wider uppercase text-sm mb-4 block">Expertise</span>
+                    <h2 class="text-4xl md:text-5xl font-bold">Mes Compétences</h2>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 max-w-5xl mx-auto">
+                    <!-- HTML -->
+                    <div
+                        class="bg-gerold-bg p-6 rounded-2xl flex flex-col items-center justify-center text-center border border-white/5 hover:border-gerold-primary/50 hover:-translate-y-2 transition-all duration-300 group scroll-reveal">
+                        <i
+                            class="fa-brands fa-html5 text-5xl text-[#E34F26] mb-4 group-hover:scale-110 transition-transform"></i>
+                        <h3 class="font-bold text-lg mb-1">HTML</h3>
+                        <p class="text-xs text-gerold-textSecondary">Création de site web</p>
+                    </div>
+
+                    <!-- CSS -->
+                    <div
+                        class="bg-gerold-bg p-6 rounded-2xl flex flex-col items-center justify-center text-center border border-white/5 hover:border-gerold-primary/50 hover:-translate-y-2 transition-all duration-300 group scroll-reveal delay-100">
+                        <i
+                            class="fa-brands fa-css3-alt text-5xl text-[#1572B6] mb-4 group-hover:scale-110 transition-transform"></i>
+                        <h3 class="font-bold text-lg mb-1">CSS</h3>
+                        <p class="text-xs text-gerold-textSecondary">Style et design</p>
+                    </div>
+
+                    <!-- JavaScript -->
+                    <div
+                        class="bg-gerold-bg p-6 rounded-2xl flex flex-col items-center justify-center text-center border border-white/5 hover:border-gerold-primary/50 hover:-translate-y-2 transition-all duration-300 group scroll-reveal delay-200">
+                        <i
+                            class="fa-brands fa-js text-5xl text-[#F7DF1E] mb-4 group-hover:scale-110 transition-transform"></i>
+                        <h3 class="font-bold text-lg mb-1">JavaScript</h3>
+                        <p class="text-xs text-gerold-textSecondary">Interactivité</p>
+                    </div>
+
+                    <!-- Tailwind CSS -->
+                    <div
+                        class="bg-gerold-bg p-6 rounded-2xl flex flex-col items-center justify-center text-center border border-white/5 hover:border-gerold-primary/50 hover:-translate-y-2 transition-all duration-300 group scroll-reveal delay-300">
+                        <svg class="w-12 h-12 text-[#38B2AC] mb-4 group-hover:scale-110 transition-transform"
+                            viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.4-1.8c0.913,0.203,1.565,0.865,2.296,1.608 C13.882,10.603,15.253,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.4,1.8c-0.913-0.203-1.565-0.865-2.296-1.608 C16.12,6.197,14.749,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.4-1.8c0.913,0.203,1.565,0.865,2.296,1.608 C7.882,17.803,9.253,19.2,12.001,19.2c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.4,1.8c-0.913-0.203-1.565-0.865-2.296-1.608 C10.12,13.397,8.749,12,6.001,12z">
+                            </path>
+                        </svg>
+                        <h3 class="font-bold text-lg mb-1">Tailwind</h3>
+                        <p class="text-xs text-gerold-textSecondary">Framework CSS</p>
+                    </div>
+
+                    <!-- Python -->
+                    <div
+                        class="bg-gerold-bg p-6 rounded-2xl flex flex-col items-center justify-center text-center border border-white/5 hover:border-gerold-primary/50 hover:-translate-y-2 transition-all duration-300 group scroll-reveal delay-300 md:col-span-1 lg:col-span-1 md:col-start-2 lg:col-start-auto">
+                        <i
+                            class="fa-brands fa-python text-5xl text-[#3776AB] mb-4 group-hover:scale-110 transition-transform"></i>
+                        <h3 class="font-bold text-lg mb-1">Python</h3>
+                        <p class="text-xs text-gerold-textSecondary">Backend & Data</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Projets -->
+        <section id="projects" class="py-24 container mx-auto px-6">
+            <div class="text-center mb-16 scroll-reveal">
+                <span
+                    class="text-gerold-primary font-semibold tracking-wider uppercase text-sm mb-4 block">Portfolio</span>
+                <h2 class="text-4xl md:text-5xl font-bold">Mes Derniers Projets</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Projet 1 -->
+                <div class="bg-[#1A1325] rounded-3xl overflow-hidden border border-white/5 group scroll-reveal">
+                    <div class="h-64 bg-gerold-bg relative overflow-hidden flex items-center justify-center">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#1A1325] to-transparent z-10 opacity-60">
+                        </div>
+                        <img src="./projet_ecommerce.png" alt="E-commerce Sacs et Chaussures"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-8 relative z-20">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="px-3 py-1 bg-gerold-primary/10 text-gerold-primary text-xs rounded-full">HTML</span>
+                            <span
+                                class="px-3 py-1 bg-gerold-primary/10 text-gerold-primary text-xs rounded-full">Tailwind
+                                CSS</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 group-hover:text-gerold-primary transition-colors">E-commerce
+                            Mode</h3>
+                        <p class="text-gerold-textSecondary mb-6 line-clamp-2">Conception d'un site de vente en ligne
+                            moderne et élégant pour des sacs à main et chaussures.</p>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div
+                    class="bg-[#1A1325] rounded-3xl overflow-hidden border border-white/5 group scroll-reveal delay-100">
+                    <div class="h-64 bg-gerold-bg relative overflow-hidden flex items-center justify-center">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#1A1325] to-transparent z-10 opacity-60">
+                        </div>
+                        <img src="./projet_portfolio.png" alt="Portfolio Association"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-8 relative z-20">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="px-3 py-1 bg-gerold-primary/10 text-gerold-primary text-xs rounded-full">JavaScript</span>
+                            <span
+                                class="px-3 py-1 bg-gerold-primary/10 text-gerold-primary text-xs rounded-full">Tailwind
+                                CSS</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 group-hover:text-gerold-primary transition-colors">Portfolio
+                            Association</h3>
+                        <p class="text-gerold-textSecondary mb-6 line-clamp-2">Conception d'un portfolio sur-mesure pour
+                            présenter les actions et membres d'une association.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Contact -->
+        <section id="contact" class="bg-[#140C1C] py-24 border-y border-white/5">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto flex flex-col md:flex-row gap-12 items-center">
+                    <div class="md:w-1/2 scroll-reveal">
+                        <span
+                            class="text-gerold-primary font-semibold tracking-wider uppercase text-sm mb-4 block">Contact</span>
+                        <h2 class="text-4xl md:text-5xl font-bold mb-6">Travaillons <br>Ensemble!</h2>
+                        <p class="text-gerold-textSecondary leading-relaxed mb-8">
+                            N'hésitez pas à me contacter pour discuter de vos projets de développement web, ou
+                            simplement pour échanger.
+                        </p>
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4 group">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-gerold-primary/10 flex items-center justify-center text-gerold-primary group-hover:bg-gerold-primary group-hover:text-white transition-colors">
+                                    <i class="fa-regular fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gerold-textSecondary">Email</p>
+                                    <a href="mailto:secksokhnamamefaty@gmail.com"
+                                        class="font-bold hover:text-gerold-primary transition-colors">secksokhnamamefaty@gmail.com</a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 w-full scroll-reveal delay-200">
+                        <form action="https://formsubmit.co/secksokhnamamefaty@gmail.com" method="POST"
+                            class="bg-[#1A1325] p-8 rounded-3xl border border-white/5 shadow-2xl">
+                            <h3 class="text-2xl font-bold mb-6">M'envoyer un message</h3>
+                            <div class="space-y-4">
+                                <input type="hidden" name="_subject" value="Nouveau message de votre Portfolio !">
+                                <input type="text" name="name" placeholder="Votre nom" required
+                                    class="w-full bg-gerold-bg border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-gerold-primary focus:ring-1 focus:ring-gerold-primary transition-all">
+                                <input type="email" name="email" placeholder="Votre email" required
+                                    class="w-full bg-gerold-bg border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-gerold-primary focus:ring-1 focus:ring-gerold-primary transition-all">
+                                <textarea rows="4" name="message" placeholder="Votre message" required
+                                    class="w-full bg-gerold-bg border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-gerold-primary focus:ring-1 focus:ring-gerold-primary transition-all resize-none"></textarea>
+                                <button type="submit"
+                                    class="w-full bg-gerold-primary hover:bg-opacity-90 text-white font-bold py-4 rounded-xl transition-all duration-300 shadow-[0_4px_14px_0_rgba(139,92,246,0.39)] hover:shadow-[0_6px_20px_rgba(139,92,246,0.23)] hover:-translate-y-1">
+                                    Envoyer le message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gerold-bg border-t border-white/5 pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8 gap-6">
+                <a href="#" class="text-3xl font-bold tracking-tighter">
+                    Faty<span class="text-gerold-primary">.</span>
+                </a>
+
+                <div class="flex space-x-4">
+                    <a href="https://github.com/sokhna-mame22"
+                        class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-gerold-textSecondary hover:bg-white hover:text-black hover:border-white transition-all duration-300">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="https://wa.me/221787598822" target="_blank"
+                        class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-gerold-textSecondary hover:bg-white hover:text-black hover:border-white transition-all duration-300">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center text-gerold-textSecondary text-sm border-t border-white/5 pt-8">
+                <p>&copy; 2024 Sokhna Mame Faty Seck. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
